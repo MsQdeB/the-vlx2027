@@ -3418,29 +3418,59 @@ body.lightbox-open {
 }
 
 .announce-includes {
-  max-width: 640px;
-  margin: 4px auto 30px;
-  text-align: center;
+  max-width: 620px;
+  margin: 6px auto 34px;
+  background: var(--paper-2);
+  border: 1px solid var(--rule);
+  box-shadow: 5px 5px 0 var(--paper-3);
+  padding: 26px 30px 24px;
 }
 
 .announce-includes-label {
   display: block;
+  text-align: center;
   font-family: var(--sans);
-  font-size: 0.66rem;
+  font-size: 0.68rem;
   font-weight: 800;
   letter-spacing: 0.4em;
   text-transform: uppercase;
   color: var(--red);
-  margin-bottom: 12px;
+  margin-bottom: 18px;
 }
 
 .announce-includes-list {
+  list-style: none;
+  margin: 0 auto;
+  padding: 0;
+  max-width: 500px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px 32px;
+  text-align: left;
+}
+
+.announce-includes-list li {
+  position: relative;
+  padding-left: 22px;
   font-family: var(--serif);
-  font-style: italic;
-  font-size: 1.08rem;
-  line-height: 1.8;
+  font-size: 1.02rem;
+  line-height: 1.5;
   color: var(--ink);
-  margin: 0;
+}
+
+.announce-includes-list li::before {
+  content: '❖';
+  position: absolute;
+  left: 0;
+  top: 0.05em;
+  font-size: 0.82rem;
+  color: var(--red);
+}
+
+@media (max-width: 560px) {
+  .announce-includes-list {
+    grid-template-columns: 1fr;
+  }
 }
 
 /* ============================================================
