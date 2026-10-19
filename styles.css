@@ -3029,6 +3029,87 @@ a {
   opacity: 0.82;
 }
 
+/* Primary CTA — bigger, red, impossible to miss */
+.guide-btn-primary {
+  font-size: 0.74rem;
+  letter-spacing: 0.2em;
+  padding: 15px 30px;
+  background: var(--red);
+  border-color: var(--red);
+  box-shadow: 4px 4px 0 var(--paper-3);
+}
+
+.guide-btn-primary:hover {
+  opacity: 0.88;
+}
+
+/* ===== registration open block (replaces the countdown) ===== */
+.reg-open {
+  max-width: 640px;
+  margin: 0 auto 40px;
+  background: var(--paper-2);
+  border: 1px solid var(--rule);
+  box-shadow: 6px 6px 0 var(--paper-3);
+  padding: 34px 30px 28px;
+  text-align: center;
+}
+
+.reg-open-kicker {
+  font-family: var(--sans);
+  font-size: 0.66rem;
+  font-weight: 800;
+  letter-spacing: 0.4em;
+  text-transform: uppercase;
+  color: var(--red);
+  margin: 0 0 10px;
+}
+
+.reg-open-title {
+  font-family: var(--display);
+  font-weight: 800;
+  font-size: clamp(1.6rem, 4vw, 2.2rem);
+  line-height: 1.2;
+  margin: 0 0 12px;
+}
+
+.reg-open-text {
+  font-family: var(--serif);
+  font-size: 1rem;
+  line-height: 1.7;
+  color: var(--ink-soft);
+  margin: 0 auto 20px;
+  max-width: 46ch;
+}
+
+.reg-open-btn {
+  display: inline-block;
+  font-family: var(--sans);
+  font-size: 0.8rem;
+  font-weight: 800;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  background: var(--red);
+  color: var(--paper);
+  border: 1px solid var(--red);
+  padding: 18px 42px;
+  text-decoration: none;
+  box-shadow: 5px 5px 0 var(--paper-3);
+  transition: transform 0.15s ease, opacity 0.2s ease;
+}
+
+.reg-open-btn:hover {
+  opacity: 0.9;
+  transform: translate(-1px, -1px);
+}
+
+.reg-open-note {
+  font-family: var(--serif);
+  font-style: italic;
+  font-size: 0.88rem;
+  color: var(--ink-faint);
+  margin: 16px 0 0;
+}
+
 .guide-extra {
   font-family: var(--serif);
   font-size: 0.88rem;
