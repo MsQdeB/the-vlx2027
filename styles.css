@@ -37,6 +37,7 @@
   --rule: #16120e;
   --hair: #c6bba2;
   --red: #8a2a1e;      /* oxblood — vintage press accent */
+  --green: #3d6b46;    /* muted forest — "open" state */
   --orange: #b5541a;   /* nod to VLX brand orange */
   --gold: #a87c26;
   --serif: 'Lora', Georgia, serif;
@@ -3643,6 +3644,16 @@ body.lightbox-open {
 
 .price-flag-sold {
   background: var(--ink);
+}
+
+.price-flag-open {
+  background: var(--green);
+}
+
+.price-flag-next {
+  background: var(--paper);
+  color: var(--ink);
+  border: 1px solid var(--ink);
 }
 
 /* Live bands — full line-up grid (three posters, portrait) */
