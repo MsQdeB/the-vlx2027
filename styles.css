@@ -3044,6 +3044,16 @@ a {
   opacity: 0.88;
 }
 
+/* The open registration card — a little highlight so it reads first */
+.guide-col--open {
+  border-top: 4px solid var(--green);
+  box-shadow: 5px 5px 0 var(--paper-3);
+}
+
+.guide-col--open .guide-when {
+  color: var(--green);
+}
+
 /* ===== registration open block (replaces the countdown) ===== */
 .reg-open {
   max-width: 640px;
