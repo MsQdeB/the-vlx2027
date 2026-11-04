@@ -3313,6 +3313,11 @@ a {
   color: var(--ink);
 }
 
+.extras-cta {
+  text-align: center;
+  margin: 10px 0 0;
+}
+
 /* ===== lightbox (image zoom) ===== */
 .lightbox {
   position: fixed;
