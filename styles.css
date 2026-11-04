@@ -1072,7 +1072,7 @@ a {
 }
 
 .registrations-title::after {
-  content: 'Registration dates';
+  content: 'Dates & Pricing';
   display: block;
   font-family: var(--display);
   font-weight: 800;
