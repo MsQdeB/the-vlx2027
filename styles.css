@@ -3299,6 +3299,20 @@ a {
   margin: 0 0 6px;
 }
 
+.extras-note {
+  max-width: 620px;
+  margin: 0 auto 30px;
+  text-align: center;
+  font-family: var(--serif);
+  font-size: 0.95rem;
+  line-height: 1.6;
+  color: var(--ink-soft);
+}
+
+.extras-note strong {
+  color: var(--ink);
+}
+
 /* ===== lightbox (image zoom) ===== */
 .lightbox {
   position: fixed;
