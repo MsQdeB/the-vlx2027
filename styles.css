@@ -3054,6 +3054,21 @@ a {
   color: var(--green);
 }
 
+.guide-flow {
+  font-family: var(--serif);
+  font-size: 0.9rem;
+  line-height: 1.5;
+  color: var(--ink);
+  background: rgba(61, 107, 70, 0.1);
+  border-left: 3px solid var(--green);
+  padding: 9px 12px;
+  margin: 0 0 14px;
+}
+
+.guide-flow strong {
+  color: var(--green);
+}
+
 /* ===== registration open block (replaces the countdown) ===== */
 .reg-open {
   max-width: 640px;
