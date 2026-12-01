@@ -3313,6 +3313,16 @@ a {
   color: var(--ink);
 }
 
+.extras-hint {
+  max-width: 620px;
+  margin: -18px auto 30px;
+  text-align: center;
+  font-family: var(--serif);
+  font-style: italic;
+  font-size: 0.88rem;
+  color: var(--ink-faint);
+}
+
 .extras-cta {
   text-align: center;
   margin: 10px 0 0;
