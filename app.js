@@ -276,8 +276,12 @@
     clearTimeout(timer);
     timer = setTimeout(resolve, 450);
   });
+})();
 
-  /* ------------------------------------------------- lightbox (image / panel) */
+/* --------------------------------------------------- lightbox (image / panel)
+   Standalone IIFE — the lightbox is used on every page state and must not
+   depend on the (now removed) "around the world" time converter. */
+(function () {
   var lightbox = document.getElementById('lightbox');
   if (lightbox) {
     var lbImg = lightbox.querySelector('.lightbox-img');
